@@ -1,0 +1,3 @@
+Operating Systems Study Sheet
+
+This placeholder document represents study material for operating systems.

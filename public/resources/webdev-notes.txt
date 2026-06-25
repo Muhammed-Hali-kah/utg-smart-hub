@@ -1,0 +1,3 @@
+Web Development Notes
+
+This placeholder file is for web development course notes.
