@@ -40,7 +40,7 @@ export default function Login() {
         <p className="text-slate-400 text-sm text-center">
           No account? <Link to="/signup" style={{color:'#D4AF37'}}>Sign up here</Link>
         </p>
-        <p className="text-slate-500 text-xs text-center">Admin: admin@utg.edu / group6</p>
+        <p className="text-slate-500 text-xs text-center">Admin: admin@utg.edu / admin123</p>
       </div>
     </div>
   );
